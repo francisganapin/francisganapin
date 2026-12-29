@@ -3,7 +3,7 @@
   <desc id="desc">A dumbbell rises beside a membership card with a check mark. A Python and PyQt app for member records, renewals and check-ins.</desc>
   <defs>
     <radialGradient id="night" cx=".53" cy=".3" r=".66">
-      <stop stop-color="#1b5832"/><stop offset="1" stop-color="#0d1117"/>
+      <stop stop-color="#1b5832"/><stop offset="1" stop-color="#08150e"/>
     </radialGradient>
     <linearGradient id="plate" x2="0" y2="1">
       <stop stop-color="#c3ffbc"/><stop offset=".22" stop-color="#7ee787"/><stop offset=".7" stop-color="#2ea043"/><stop offset="1" stop-color="#166534"/>
@@ -56,7 +56,7 @@
       </g>
     </g>
     <path d="M26 176H464" stroke="#284734"/>
-    <text x="26" y="217" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="-.8">Gym Management System</text>
+    <text x="26" y="217" fill="#edfff1" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="-.8">Gym Management System</text>
     <text x="27" y="251" fill="#7ee787" font-family="monospace" font-size="20">Python / PyQt6</text>
     <path d="M433 220l23 -23m-21 0h21v21" stroke="#7ee787" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   </g>

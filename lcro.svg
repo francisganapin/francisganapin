@@ -3,7 +3,7 @@
   <desc id="desc">A government building and a closed padlock indicate a private project.</desc>
   <defs>
     <radialGradient id="forest" cx=".14" cy=".48" r=".56">
-      <stop stop-color="#185431"/><stop offset=".52" stop-color="#10291f"/><stop offset="1" stop-color="#0d1117"/>
+      <stop stop-color="#185431"/><stop offset=".52" stop-color="#10291f"/><stop offset="1" stop-color="#08150e"/>
     </radialGradient>
     <linearGradient id="jade" x2=".35" y2="1">
       <stop stop-color="#d3ffd9"/><stop offset=".45" stop-color="#7ee787"/><stop offset="1" stop-color="#2ea043"/>
@@ -30,7 +30,7 @@
   <path d="M67 54 120 28 173 54Z" fill="#10502a"/>
   <circle cx="120" cy="45" r="7" fill="#b5ffd2"/>
   <path class="spark" d="M45 21l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3ZM199 80l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2Z" fill="#abfabc"/>
-  <text x="242" y="91" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="bold" letter-spacing="-1">LCRO Government System</text>
+  <text x="242" y="91" fill="#edfff1" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="bold" letter-spacing="-1">LCRO Government System</text>
   <path d="M743 43v70" stroke="#284734" stroke-width="2"/>
   <g transform="translate(800 78)">
     <path d="M-13 -4v-9a13 13 0 0 1 26 0v9" fill="none" stroke="#99f9ad" stroke-width="6"/>

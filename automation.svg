@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="364" height="64" viewBox="0 0 364 64" role="img" aria-labelledby="title desc">
+  <title id="title">Basic automation</title>
+  <desc id="desc">A lightning bolt triggers a turning gear, then a check mark appears.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2=".2">
+      <stop stop-color="#102e1c"/><stop offset="1" stop-color="#08150e"/>
+    </linearGradient>
+    <style>
+      @keyframes spin {to {transform:rotate(360deg)}}
+      @keyframes run {from {transform:translateX(0)} to {transform:translateX(108px)}}
+      @keyframes done {0%,35% {stroke-dashoffset:24} 58%,89% {stroke-dashoffset:0} 100% {stroke-dashoffset:-24}}
+      @media (prefers-reduced-motion:no-preference) {
+        .wheel {animation:spin 5.6s linear infinite}
+        .pulse {animation:run 2.8s cubic-bezier(.2,.48,.25,1) infinite}
+        .check {animation:done 2.8s ease-in-out infinite}
+      }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="362" height="62" rx="16" fill="url(#panel)" stroke="#27643c" stroke-width="2"/>
+  <path d="M33 32H141" stroke="#388c4b" stroke-width="3"/>
+  <circle class="pulse" cx="33" cy="32" r="3.5" fill="#b5ffbd"/>
+  <circle cx="33" cy="32" r="15" fill="#133f24" stroke="#4acb62" stroke-width="2"/>
+  <path d="M36 20 25 34h7l-2 10 11-15h-7Z" fill="#9bffa6" stroke="#9bffa6" stroke-linejoin="round"/>
+  <g transform="translate(87 32)">
+    <circle r="15" fill="#102e1c"/>
+    <g class="wheel" stroke="#7ee787" stroke-width="6">
+      <path d="M0 -20v7M0 13v7M-20 0h7M13 0h7M-14 -14l5 5M9 9l5 5M-14 14l5 -5M9 -9l5 -5"/>
+      <circle r="12" fill="none"/>
+    </g>
+    <circle r="4" fill="#39d353"/>
+  </g>
+  <circle cx="141" cy="32" r="15" fill="#155229" stroke="#56d364" stroke-width="2"/>
+  <path class="check" d="M133 32l5 5 11 -11" fill="none" stroke="#d3ffda" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24"/>
+  <text x="177" y="39" fill="#9be9a8" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="20">Basic automation</text>
+</svg>

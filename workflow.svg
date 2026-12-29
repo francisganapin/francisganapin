@@ -48,7 +48,7 @@
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1000" height="234" fill="#0d1117"/>
+    <rect width="1000" height="234" fill="#08150e"/>
     <rect width="1000" height="170" fill="url(#dots)"/>
     <g opacity=".85">
       <ellipse cx="166" cy="91" rx="190" ry="120" fill="url(#glow)" color="#238636"/>
@@ -76,7 +76,7 @@
       <rect x="-82" y="-54" width="164" height="116" rx="13" fill="#166435"/>
       <rect x="-82" y="-58" width="164" height="115" rx="13" fill="url(#screen)" stroke="#9be9a8" stroke-width="3"/>
       <path d="M-80 -33H80" stroke="#419053" stroke-width="2"/>
-      <circle cx="-66" cy="-45" r="4" fill="#ff7b72"/><circle cx="-53" cy="-45" r="4" fill="#e3b341"/><circle cx="-40" cy="-45" r="4" fill="#56d364"/>
+      <circle cx="-66" cy="-45" r="4" fill="#196c2e"/><circle cx="-53" cy="-45" r="4" fill="#39d353"/><circle cx="-40" cy="-45" r="4" fill="#56d364"/>
       <path d="M-48 -9 0 -16 48 11 0 38 -48 31 0 11 -48 -9 0 38M-48 31 0 -16M0 11H48" fill="none" stroke="#8fde9a" stroke-width="2" opacity=".82"/>
       <g fill="#bcffcf"><circle cx="-48" cy="-9" r="7"/><circle cx="-48" cy="31" r="7"/></g>
       <g class="neuron" fill="#56d364"><circle cy="-16" r="7"/><circle cy="11" r="7"/><circle cy="38" r="7"/></g>

@@ -3,7 +3,7 @@
   <desc id="desc">A magnifying glass scans a stack of books beside a steaming cup of coffee. A Django REST API for cataloging books and authors.</desc>
   <defs>
     <radialGradient id="night" cx=".53" cy=".3" r=".66">
-      <stop stop-color="#1d5135"/><stop offset="1" stop-color="#0d1117"/>
+      <stop stop-color="#1d5135"/><stop offset="1" stop-color="#08150e"/>
     </radialGradient>
     <linearGradient id="page" x2="0" y2="1">
       <stop stop-color="#f6fff5"/><stop offset="1" stop-color="#b1cdbe"/>
@@ -64,7 +64,7 @@
       <path d="M343 95l29 29" stroke="#c3ffe2" stroke-width="5" stroke-linecap="round"/>
       <circle cx="302" cy="59" r="41" fill="url(#lens)" stroke="#2a8045" stroke-width="10"/>
       <circle cx="300" cy="56" r="41" fill="none" stroke="#bfffcf" stroke-width="6"/>
-      <path d="M273 52q4 -19 24 -23" stroke="white" stroke-width="5" opacity=".85" stroke-linecap="round" fill="none"/>
+      <path d="M273 52q4 -19 24 -23" stroke="#edfff1" stroke-width="5" opacity=".85" stroke-linecap="round" fill="none"/>
     </g>
     </g>
     <g transform="translate(92 115) scale(.96)">
@@ -73,8 +73,8 @@
         <path d="M30 0C61 -10 58 23 29 20" fill="none" stroke="#a1efb1" stroke-width="8"/>
         <path d="M-37 -8Q-37 25 -17 31Q0 36 17 31Q37 25 37 -8Z" fill="#e6ffed" stroke="#f0fff4" stroke-width="2"/>
         <path d="M-35 -6Q-32 24 -14 30Q2 34 16 30Q-18 28 -21 -5Z" fill="#81cf90"/>
-        <ellipse cy="-8" rx="37" ry="10" fill="#5e301c" stroke="#f0fff4" stroke-width="4"/>
-        <path d="M-21 -8Q-12 -14 8 -12M10 -5Q16 -5 22 -8" fill="none" stroke="#d4975c" stroke-width="2.6" stroke-linecap="round"/>
+        <ellipse cy="-8" rx="37" ry="10" fill="#124827" stroke="#f0fff4" stroke-width="4"/>
+        <path d="M-21 -8Q-12 -14 8 -12M10 -5Q16 -5 22 -8" fill="none" stroke="#69de83" stroke-width="2.6" stroke-linecap="round"/>
         <g stroke="#d6ffde" stroke-width="4" stroke-linecap="round" fill="none">
           <path class="steam" d="M-16 -23c9 -12 -13 -15 -3 -29"/>
           <path class="steam middle" d="M1 -26c11 -12 -12 -19 0 -36"/>
@@ -82,7 +82,7 @@
         </g>
     </g>
     <path d="M26 176H464" stroke="#284734"/>
-    <text x="26" y="217" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="-.8">Library Management System</text>
+    <text x="26" y="217" fill="#edfff1" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="-.8">Library Management System</text>
     <text x="27" y="251" fill="#7ee787" font-family="monospace" font-size="20">Django / REST API</text>
     <g transform="translate(353 244) scale(.49)">
       <path d="M-13 -4v-9a13 13 0 0 1 26 0v9" fill="none" stroke="#99f9ad" stroke-width="6"/>
