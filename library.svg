@@ -2,18 +2,27 @@
   <title id="title">Library Management System · Private</title>
   <desc id="desc">A magnifying glass scans a stack of books beside a steaming cup of coffee. A Django REST API for cataloging books and authors.</desc>
   <defs>
-    <radialGradient id="night" cx=".53" cy=".3" r=".66">
-      <stop stop-color="#1d5135"/><stop offset="1" stop-color="#08150e"/>
+    <linearGradient id="evergreen" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#09281f"/><stop offset=".66" stop-color="#275c40"/><stop offset="1" stop-color="#0c2c20"/>
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop stop-color="#d7ffab" stop-opacity=".36"/><stop offset="1" stop-color="#a9ea9b" stop-opacity="0"/>
     </radialGradient>
+    <path id="fir" d="M0 -100 -11 -74 -6 -76 -17 -57 -10 -60 -22 -40 -14 -43 -28 -21 -18 -24 -32 -6 -3 -10 -3 0H3V-10L32 -6 18 -24 28 -21 14 -43 22 -40 10 -60 17 -57 6 -76 11 -74Z"/>
+    <g id="sprig">
+      <path d="M0 0Q9 -46 47 -82" fill="none" stroke="#6aa766" stroke-width="2"/>
+      <path d="M5 -16Q-13 -28 -9 -49Q9 -39 5 -16M17 -44Q4 -61 16 -76Q28 -65 17 -44M32 -65Q29 -91 59 -101Q57 -76 32 -65Z" fill="#72b76f"/>
+      <path d="M10 -31Q24 -52 49 -40Q36 -22 10 -31M25 -55Q49 -71 69 -53Q48 -40 25 -55M1 -5Q16 -21 34 -13Q19 0 1 -5Z" fill="#3b925d"/>
+      <path d="M32 -66 51 -92M24 -54 56 -55M10 -31 39 -39" fill="none" stroke="#25583d" stroke-width="1.5"/>
+    </g>
+    <g id="firefly"><circle r="9" fill="url(#mist)"/><circle r="1.9" fill="#deff9b"/></g>
+
     <linearGradient id="page" x2="0" y2="1">
       <stop stop-color="#f6fff5"/><stop offset="1" stop-color="#b1cdbe"/>
     </linearGradient>
     <linearGradient id="lens" x2=".5" y2="1">
       <stop stop-color="#d7fff3" stop-opacity=".6"/><stop offset="1" stop-color="#469b7d" stop-opacity=".7"/>
     </linearGradient>
-    <pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse">
-      <path d="M0 16 32 0 64 16 32 32Z" fill="none" stroke="#8cf69f" opacity=".2"/>
-    </pattern>
     <clipPath id="panel"><rect width="490" height="278" rx="22"/></clipPath>
     <g id="book" stroke-linejoin="round">
       <path d="M0 0l78 -33 116 25 -77 36Z" stroke="currentColor" fill="currentColor" stroke-width="4"/>
@@ -27,27 +36,154 @@
     </g>
     <style>
       @keyframes search {0%,100% {transform:translate(0,0)} 48%,53% {transform:translate(-104px,24px)}}
-      @keyframes twinkle {0%,100%{opacity:.34} 55%{opacity:1}}
       @keyframes slideBook {0%,100%{transform:translateX(0)} 48%,58%{transform:translate(-24px,-5px)}}
       @keyframes steamRise {0%{opacity:0;transform:translateY(5px)} 36%{opacity:.95} 100%{opacity:0;transform:translate(7px,-18px)}}
+
+      @keyframes breeze {0%,100%{transform:rotate(-3deg)}50%{transform:rotate(5deg)}}
+      @keyframes wander {0%,100%{opacity:.5;transform:translate(0,0)} 40%{opacity:1;transform:translate(7px,-11px)}70%{opacity:.75;transform:translate(14px,-3px)}}
       @media (prefers-reduced-motion:no-preference) {
+        .branch {animation:breeze 5s ease-in-out infinite}
+        .flies {animation:wander 6s ease-in-out infinite}
+        .late {animation-delay:-3.1s}
         .steam {animation:steamRise 2.1s ease-out -1.4s infinite}
         .steam.middle {animation-delay:-.7s}
         .steam.last {animation-delay:-1.8s}
         .topBook {animation:slideBook 3.5s ease-in-out infinite}
         .glass {animation:search 3.5s ease-in-out infinite}
-        .star {animation:twinkle 2.3s ease-in-out infinite}
       }
     </style>
   </defs>
   <g clip-path="url(#panel)">
-    <rect width="490" height="278" fill="url(#night)"/>
-    <path d="M0 0H490V173H0Z" fill="url(#grid)"/>
-    <path d="M0 97h32m385 0h30l18 -10h25" stroke="#408f52" stroke-width="2" opacity=".6" fill="none"/>
-    <circle cx="32" cy="97" r="4" fill="#85eda3"/><circle cx="447" cy="97" r="4" fill="#85eda3"/>
-    <g class="star" fill="#9be9a8">
-      <path d="M45 24l3 11 10 3 -10 3 -3 11 -3 -11 -11 -3 11 -3ZM446 117l2 8 8 2 -8 2 -2 8 -2 -8 -8 -2 8 -2Z"/>
-      <circle cx="365" cy="29" r="3"/><circle cx="100" cy="127" r="3"/>
+    <rect width="490" height="278" fill="#071e16"/>
+    <clipPath id="scene"><rect width="490" height="176"/></clipPath>
+    <g clip-path="url(#scene)">
+    <g transform="scale(0.49 0.5866666666666667)">
+      <rect width="1000" height="300" fill="url(#evergreen)"/>
+      <path d="M0 155 105 83 142 107 178 90 280 155 425 65 466 93 500 75 640 145 721 103 770 119 876 59 1000 143V300H0Z" fill="#387252" opacity=".69"/>
+      <path d="M0 123 82 163 167 115 272 191 354 155 442 179 568 93 697 194 825 145 884 167 1000 95V300H0Z" fill="#245c42"/>
+      <path d="M0 180Q135 124 309 200T627 178T1000 164V300H0Z" fill="#1d503a"/>
+    </g>
+    <g fill="#194932">
+      <path d="M0 100 25 110 49 118 74 123 98 125 123 125 147 123 172 120 196 117 221 115 245 116 270 118 294 121 319 124 343 127 368 128 392 126 417 122 441 115 466 106 490 96V176H0Z"/>
+      <use xlink:href="#fir" transform="translate(0 104) scale(0.50 0.65)"/>
+      <use xlink:href="#fir" transform="translate(22 113) scale(0.32 0.42)"/>
+      <use xlink:href="#fir" transform="translate(36 118) scale(0.52 0.68)"/>
+      <use xlink:href="#fir" transform="translate(62 125) scale(0.21 0.27)"/>
+      <use xlink:href="#fir" transform="translate(69 127) scale(0.37 0.48)"/>
+      <use xlink:href="#fir" transform="translate(88 129) scale(0.22 0.28)"/>
+      <use xlink:href="#fir" transform="translate(100 130) scale(0.28 0.36)"/>
+      <use xlink:href="#fir" transform="translate(115 129) scale(0.25 0.32)"/>
+      <use xlink:href="#fir" transform="translate(122 129) scale(0.15 0.20)"/>
+      <use xlink:href="#fir" transform="translate(130 129) scale(0.16 0.21)"/>
+      <use xlink:href="#fir" transform="translate(136 128) scale(0.20 0.26)"/>
+      <use xlink:href="#fir" transform="translate(145 127) scale(0.29 0.38)"/>
+      <use xlink:href="#fir" transform="translate(155 126) scale(0.23 0.30)"/>
+      <use xlink:href="#fir" transform="translate(165 125) scale(0.29 0.38)"/>
+      <use xlink:href="#fir" transform="translate(177 123) scale(0.26 0.34)"/>
+      <use xlink:href="#fir" transform="translate(187 122) scale(0.28 0.36)"/>
+      <use xlink:href="#fir" transform="translate(200 121) scale(0.31 0.41)"/>
+      <use xlink:href="#fir" transform="translate(211 120) scale(0.32 0.42)"/>
+      <use xlink:href="#fir" transform="translate(223 119) scale(0.26 0.33)"/>
+      <use xlink:href="#fir" transform="translate(236 119) scale(0.25 0.32)"/>
+      <use xlink:href="#fir" transform="translate(246 120) scale(0.27 0.35)"/>
+      <use xlink:href="#fir" transform="translate(253 120) scale(0.24 0.32)"/>
+      <use xlink:href="#fir" transform="translate(265 121) scale(0.19 0.24)"/>
+      <use xlink:href="#fir" transform="translate(272 122) scale(0.33 0.43)"/>
+      <use xlink:href="#fir" transform="translate(289 124) scale(0.31 0.41)"/>
+      <use xlink:href="#fir" transform="translate(304 126) scale(0.25 0.33)"/>
+      <use xlink:href="#fir" transform="translate(313 128) scale(0.33 0.43)"/>
+      <use xlink:href="#fir" transform="translate(326 129) scale(0.35 0.45)"/>
+      <use xlink:href="#fir" transform="translate(343 131) scale(0.15 0.20)"/>
+      <use xlink:href="#fir" transform="translate(349 131) scale(0.14 0.18)"/>
+      <use xlink:href="#fir" transform="translate(353 132) scale(0.14 0.18)"/>
+      <use xlink:href="#fir" transform="translate(358 132) scale(0.29 0.38)"/>
+      <use xlink:href="#fir" transform="translate(372 132) scale(0.33 0.43)"/>
+      <use xlink:href="#fir" transform="translate(388 131) scale(0.28 0.36)"/>
+      <use xlink:href="#fir" transform="translate(396 130) scale(0.21 0.27)"/>
+      <use xlink:href="#fir" transform="translate(402 129) scale(0.36 0.47)"/>
+      <use xlink:href="#fir" transform="translate(421 124) scale(0.26 0.34)"/>
+      <use xlink:href="#fir" transform="translate(432 121) scale(0.26 0.33)"/>
+      <use xlink:href="#fir" transform="translate(446 117) scale(0.47 0.61)"/>
+      <use xlink:href="#fir" transform="translate(468 109) scale(0.58 0.76)"/>
+      <use xlink:href="#fir" transform="translate(498 97) scale(0.49 0.64)"/>
+    </g>
+    <g fill="#103c2c">
+      <path d="M0 134 25 136 49 136 74 135 98 135 123 136 147 140 172 145 196 150 221 155 245 159 270 160 294 159 319 155 343 149 368 142 392 136 417 131 441 128 466 126 490 124V176H0Z"/>
+      <use xlink:href="#fir" transform="translate(0 138) scale(0.79 1.03)"/>
+      <use xlink:href="#fir" transform="translate(29 140) scale(0.36 0.47)"/>
+      <use xlink:href="#fir" transform="translate(39 140) scale(0.64 0.83)"/>
+      <use xlink:href="#fir" transform="translate(74 139) scale(0.23 0.30)"/>
+      <use xlink:href="#fir" transform="translate(83 139) scale(0.26 0.34)"/>
+      <use xlink:href="#fir" transform="translate(92 139) scale(0.35 0.45)"/>
+      <use xlink:href="#fir" transform="translate(104 139) scale(0.27 0.35)"/>
+      <use xlink:href="#fir" transform="translate(112 139) scale(0.39 0.51)"/>
+      <use xlink:href="#fir" transform="translate(128 141) scale(0.33 0.44)"/>
+      <use xlink:href="#fir" transform="translate(141 143) scale(0.19 0.25)"/>
+      <use xlink:href="#fir" transform="translate(148 144) scale(0.36 0.47)"/>
+      <use xlink:href="#fir" transform="translate(160 146) scale(0.27 0.35)"/>
+      <use xlink:href="#fir" transform="translate(172 149) scale(0.31 0.41)"/>
+      <use xlink:href="#fir" transform="translate(189 152) scale(0.20 0.25)"/>
+      <use xlink:href="#fir" transform="translate(196 154) scale(0.42 0.54)"/>
+      <use xlink:href="#fir" transform="translate(208 157) scale(0.21 0.27)"/>
+      <use xlink:href="#fir" transform="translate(215 158) scale(0.39 0.50)"/>
+      <use xlink:href="#fir" transform="translate(234 162) scale(0.38 0.50)"/>
+      <use xlink:href="#fir" transform="translate(248 163) scale(0.32 0.42)"/>
+      <use xlink:href="#fir" transform="translate(265 164) scale(0.16 0.20)"/>
+      <use xlink:href="#fir" transform="translate(271 164) scale(0.28 0.36)"/>
+      <use xlink:href="#fir" transform="translate(285 164) scale(0.39 0.50)"/>
+      <use xlink:href="#fir" transform="translate(299 162) scale(0.21 0.28)"/>
+      <use xlink:href="#fir" transform="translate(309 161) scale(0.41 0.54)"/>
+      <use xlink:href="#fir" transform="translate(328 157) scale(0.34 0.44)"/>
+      <use xlink:href="#fir" transform="translate(340 154) scale(0.41 0.53)"/>
+      <use xlink:href="#fir" transform="translate(362 148) scale(0.43 0.56)"/>
+      <use xlink:href="#fir" transform="translate(381 143) scale(0.31 0.41)"/>
+      <use xlink:href="#fir" transform="translate(392 140) scale(0.34 0.44)"/>
+      <use xlink:href="#fir" transform="translate(403 138) scale(0.16 0.21)"/>
+      <use xlink:href="#fir" transform="translate(410 136) scale(0.38 0.50)"/>
+      <use xlink:href="#fir" transform="translate(424 134) scale(0.36 0.47)"/>
+      <use xlink:href="#fir" transform="translate(436 133) scale(0.39 0.51)"/>
+      <use xlink:href="#fir" transform="translate(455 131) scale(0.38 0.50)"/>
+      <use xlink:href="#fir" transform="translate(468 130) scale(0.40 0.52)"/>
+      <use xlink:href="#fir" transform="translate(486 129) scale(0.82 1.07)"/>
+    </g>
+    <g fill="#09291e">
+      <path d="M0 167 25 172 49 173 74 173 98 172 123 171 147 171 172 173 196 176 221 180 245 185 270 188 294 190 319 189 343 186 368 181 392 174 417 167 441 161 466 156 490 152V176H0Z"/>
+      <use xlink:href="#fir" transform="translate(0 171) scale(1.01 1.32)"/>
+      <use xlink:href="#fir" transform="translate(33 177) scale(0.52 0.67)"/>
+      <use xlink:href="#fir" transform="translate(53 177) scale(0.48 0.62)"/>
+      <use xlink:href="#fir" transform="translate(67 177) scale(0.47 0.61)"/>
+      <use xlink:href="#fir" transform="translate(86 176) scale(0.27 0.35)"/>
+      <use xlink:href="#fir" transform="translate(98 176) scale(0.37 0.49)"/>
+      <use xlink:href="#fir" transform="translate(109 175) scale(0.31 0.40)"/>
+      <use xlink:href="#fir" transform="translate(121 175) scale(0.49 0.64)"/>
+      <use xlink:href="#fir" transform="translate(143 175) scale(0.47 0.62)"/>
+      <use xlink:href="#fir" transform="translate(159 176) scale(0.36 0.46)"/>
+      <use xlink:href="#fir" transform="translate(174 177) scale(0.31 0.40)"/>
+      <use xlink:href="#fir" transform="translate(184 178) scale(0.23 0.30)"/>
+      <use xlink:href="#fir" transform="translate(192 179) scale(0.21 0.28)"/>
+      <use xlink:href="#fir" transform="translate(201 181) scale(0.42 0.55)"/>
+      <use xlink:href="#fir" transform="translate(221 184) scale(0.46 0.59)"/>
+      <use xlink:href="#fir" transform="translate(236 187) scale(0.29 0.37)"/>
+      <use xlink:href="#fir" transform="translate(248 189) scale(0.33 0.43)"/>
+      <use xlink:href="#fir" transform="translate(261 191) scale(0.20 0.26)"/>
+      <use xlink:href="#fir" transform="translate(271 192) scale(0.40 0.52)"/>
+      <use xlink:href="#fir" transform="translate(289 194) scale(0.27 0.35)"/>
+      <use xlink:href="#fir" transform="translate(297 194) scale(0.29 0.38)"/>
+      <use xlink:href="#fir" transform="translate(312 193) scale(0.45 0.58)"/>
+      <use xlink:href="#fir" transform="translate(330 192) scale(0.38 0.49)"/>
+      <use xlink:href="#fir" transform="translate(348 189) scale(0.23 0.30)"/>
+      <use xlink:href="#fir" transform="translate(356 187) scale(0.24 0.31)"/>
+      <use xlink:href="#fir" transform="translate(367 185) scale(0.26 0.33)"/>
+      <use xlink:href="#fir" transform="translate(380 181) scale(0.33 0.43)"/>
+      <use xlink:href="#fir" transform="translate(392 178) scale(0.45 0.59)"/>
+      <use xlink:href="#fir" transform="translate(416 171) scale(0.25 0.32)"/>
+      <use xlink:href="#fir" transform="translate(427 169) scale(0.57 0.75)"/>
+      <use xlink:href="#fir" transform="translate(449 163) scale(0.61 0.79)"/>
+      <use xlink:href="#fir" transform="translate(472 159) scale(0.54 0.71)"/>
+    </g>
+    <g transform="translate(3 181) scale(0.62 0.62)"><g class="branch"><use xlink:href="#sprig"/></g></g><g transform="translate(488 182) scale(-0.72 0.72)"><g class="branch late"><use xlink:href="#sprig"/></g></g>
+    <g class="flies"><use xlink:href="#firefly" x="35" y="66"/><use xlink:href="#firefly" x="57" y="113"/><use xlink:href="#firefly" x="123" y="35"/></g>
+    <g class="flies late"><use xlink:href="#firefly" x="414" y="32"/><use xlink:href="#firefly" x="442" y="129"/><use xlink:href="#firefly" x="394" y="149"/></g>
     </g>
     <g transform="translate(42 0)">
     <ellipse cx="236" cy="151" rx="125" ry="14" fill="#060e0a" opacity=".6"/>
@@ -64,7 +200,7 @@
       <path d="M343 95l29 29" stroke="#c3ffe2" stroke-width="5" stroke-linecap="round"/>
       <circle cx="302" cy="59" r="41" fill="url(#lens)" stroke="#2a8045" stroke-width="10"/>
       <circle cx="300" cy="56" r="41" fill="none" stroke="#bfffcf" stroke-width="6"/>
-      <path d="M273 52q4 -19 24 -23" stroke="#edfff1" stroke-width="5" opacity=".85" stroke-linecap="round" fill="none"/>
+      <path d="M273 52q4 -19 24 -23" stroke="#f0ffe9" stroke-width="5" opacity=".85" stroke-linecap="round" fill="none"/>
     </g>
     </g>
     <g transform="translate(92 115) scale(.96)">
@@ -81,15 +217,15 @@
           <path class="steam last" d="M17 -23c11 -12 -11 -16 0 -27"/>
         </g>
     </g>
-    <path d="M26 176H464" stroke="#284734"/>
-    <text x="26" y="217" fill="#edfff1" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="-.8">Library Management System</text>
-    <text x="27" y="251" fill="#7ee787" font-family="monospace" font-size="20">Django / REST API</text>
-    <g transform="translate(353 244) scale(.49)">
-      <path d="M-13 -4v-9a13 13 0 0 1 26 0v9" fill="none" stroke="#99f9ad" stroke-width="6"/>
-      <rect x="-21" y="-6" width="42" height="33" rx="6" fill="#7ee787"/>
-      <circle cy="7" r="5" fill="#0f351e"/>
-      <path d="M0 8v10" stroke="#0f351e" stroke-linecap="round" stroke-width="5"/>
+    <path d="M26 176H464" stroke="#346444"/>
+    <text x="26" y="211" fill="#f0ffe9" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="-.8">Library Management System</text>
+    <text x="27" y="251" fill="#adf397" font-family="monospace" font-size="20">Django / REST API</text>
+    <g transform="translate(323 226) scale(0.92)">
+      <rect width="150" height="45" rx="22.5" fill="#173f2c" stroke="#8cd984" stroke-width="1.7"/>
+      <path d="M22 20v-5a7 7 0 0 1 14 0v5" stroke="#c6fba5" stroke-width="3.5" fill="none"/>
+      <rect x="17.5" y="18" width="23" height="17" rx="4" fill="#c6fba5"/>
+      <path d="M29 24v5" stroke="#0c291b" stroke-width="4" stroke-linecap="round"/>
+      <text x="52" y="31" fill="#e1ffcd" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="25">Private</text>
     </g>
-    <text x="373" y="252" fill="#7ee787" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="23">Private</text>
   </g>
 </svg>

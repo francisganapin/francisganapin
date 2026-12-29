@@ -2,18 +2,27 @@
   <title id="title">Gym Management System</title>
   <desc id="desc">A dumbbell rises beside a membership card with a check mark. A Python and PyQt app for member records, renewals and check-ins.</desc>
   <defs>
-    <radialGradient id="night" cx=".53" cy=".3" r=".66">
-      <stop stop-color="#1b5832"/><stop offset="1" stop-color="#08150e"/>
+    <linearGradient id="evergreen" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#09281f"/><stop offset=".66" stop-color="#275c40"/><stop offset="1" stop-color="#0c2c20"/>
+    </linearGradient>
+    <radialGradient id="mist">
+      <stop stop-color="#d7ffab" stop-opacity=".36"/><stop offset="1" stop-color="#a9ea9b" stop-opacity="0"/>
     </radialGradient>
+    <path id="fir" d="M0 -100 -11 -74 -6 -76 -17 -57 -10 -60 -22 -40 -14 -43 -28 -21 -18 -24 -32 -6 -3 -10 -3 0H3V-10L32 -6 18 -24 28 -21 14 -43 22 -40 10 -60 17 -57 6 -76 11 -74Z"/>
+    <g id="sprig">
+      <path d="M0 0Q9 -46 47 -82" fill="none" stroke="#6aa766" stroke-width="2"/>
+      <path d="M5 -16Q-13 -28 -9 -49Q9 -39 5 -16M17 -44Q4 -61 16 -76Q28 -65 17 -44M32 -65Q29 -91 59 -101Q57 -76 32 -65Z" fill="#72b76f"/>
+      <path d="M10 -31Q24 -52 49 -40Q36 -22 10 -31M25 -55Q49 -71 69 -53Q48 -40 25 -55M1 -5Q16 -21 34 -13Q19 0 1 -5Z" fill="#3b925d"/>
+      <path d="M32 -66 51 -92M24 -54 56 -55M10 -31 39 -39" fill="none" stroke="#25583d" stroke-width="1.5"/>
+    </g>
+    <g id="firefly"><circle r="9" fill="url(#mist)"/><circle r="1.9" fill="#deff9b"/></g>
+
     <linearGradient id="plate" x2="0" y2="1">
-      <stop stop-color="#c3ffbc"/><stop offset=".22" stop-color="#7ee787"/><stop offset=".7" stop-color="#2ea043"/><stop offset="1" stop-color="#166534"/>
+      <stop stop-color="#c3ffbc"/><stop offset=".22" stop-color="#adf397"/><stop offset=".7" stop-color="#2ea043"/><stop offset="1" stop-color="#166534"/>
     </linearGradient>
     <linearGradient id="steel" x2="0" y2="1">
       <stop stop-color="#f4fcf5"/><stop offset=".4" stop-color="#b6cfc1"/><stop offset="1" stop-color="#486854"/>
     </linearGradient>
-    <pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse">
-      <path d="M0 16 32 0 64 16 32 32Z" fill="none" stroke="#a1f7a8" opacity=".13"/>
-    </pattern>
     <clipPath id="panel"><rect width="490" height="278" rx="22"/></clipPath>
     <g id="weight" stroke-width="2">
       <rect x="48" y="-42" width="32" height="84" rx="10" fill="#176336" stroke="#9bf4a1"/>
@@ -26,7 +35,13 @@
       @keyframes lift {0%,90%,100%{transform:translateY(0)} 35%,50%{transform:translateY(-29px)}}
       @keyframes check {0%,10%{stroke-dashoffset:40} 38%,86%{stroke-dashoffset:0} 100%{stroke-dashoffset:-40}}
       @keyframes heartbeat {to{stroke-dashoffset:-360}}
+
+      @keyframes breeze {0%,100%{transform:rotate(-3deg)}50%{transform:rotate(5deg)}}
+      @keyframes wander {0%,100%{opacity:.5;transform:translate(0,0)} 40%{opacity:1;transform:translate(7px,-11px)}70%{opacity:.75;transform:translate(14px,-3px)}}
       @media (prefers-reduced-motion:no-preference) {
+        .branch {animation:breeze 5s ease-in-out infinite}
+        .flies {animation:wander 6s ease-in-out infinite}
+        .late {animation-delay:-3.1s}
         .trace {animation:heartbeat 2.6s linear infinite}
         .bar {animation:lift 2.6s ease-in-out infinite}
         .tick {animation:check 2.6s ease-in-out infinite}
@@ -34,8 +49,143 @@
     </style>
   </defs>
   <g clip-path="url(#panel)">
-    <rect width="490" height="278" fill="url(#night)"/>
-    <path d="M0 0H490V173H0Z" fill="url(#grid)"/>
+    <rect width="490" height="278" fill="#071e16"/>
+    <clipPath id="scene"><rect width="490" height="176"/></clipPath>
+    <g clip-path="url(#scene)">
+    <g transform="scale(0.49 0.5866666666666667)">
+      <rect width="1000" height="300" fill="url(#evergreen)"/>
+      <path d="M0 155 105 83 142 107 178 90 280 155 425 65 466 93 500 75 640 145 721 103 770 119 876 59 1000 143V300H0Z" fill="#387252" opacity=".69"/>
+      <path d="M0 123 82 163 167 115 272 191 354 155 442 179 568 93 697 194 825 145 884 167 1000 95V300H0Z" fill="#245c42"/>
+      <path d="M0 180Q135 124 309 200T627 178T1000 164V300H0Z" fill="#1d503a"/>
+    </g>
+    <g fill="#194932">
+      <path d="M0 100 25 110 49 118 74 123 98 125 123 125 147 123 172 120 196 117 221 115 245 116 270 118 294 121 319 124 343 127 368 128 392 126 417 122 441 115 466 106 490 96V176H0Z"/>
+      <use xlink:href="#fir" transform="translate(0 104) scale(0.74 0.96)"/>
+      <use xlink:href="#fir" transform="translate(40 119) scale(0.39 0.50)"/>
+      <use xlink:href="#fir" transform="translate(57 124) scale(0.44 0.57)"/>
+      <use xlink:href="#fir" transform="translate(80 128) scale(0.31 0.40)"/>
+      <use xlink:href="#fir" transform="translate(94 129) scale(0.29 0.37)"/>
+      <use xlink:href="#fir" transform="translate(105 130) scale(0.26 0.34)"/>
+      <use xlink:href="#fir" transform="translate(113 129) scale(0.32 0.41)"/>
+      <use xlink:href="#fir" transform="translate(125 129) scale(0.22 0.29)"/>
+      <use xlink:href="#fir" transform="translate(132 128) scale(0.26 0.34)"/>
+      <use xlink:href="#fir" transform="translate(142 127) scale(0.23 0.30)"/>
+      <use xlink:href="#fir" transform="translate(150 127) scale(0.19 0.25)"/>
+      <use xlink:href="#fir" transform="translate(156 126) scale(0.18 0.24)"/>
+      <use xlink:href="#fir" transform="translate(163 125) scale(0.16 0.21)"/>
+      <use xlink:href="#fir" transform="translate(170 124) scale(0.26 0.34)"/>
+      <use xlink:href="#fir" transform="translate(178 123) scale(0.23 0.30)"/>
+      <use xlink:href="#fir" transform="translate(188 122) scale(0.23 0.30)"/>
+      <use xlink:href="#fir" transform="translate(198 121) scale(0.32 0.42)"/>
+      <use xlink:href="#fir" transform="translate(210 120) scale(0.33 0.42)"/>
+      <use xlink:href="#fir" transform="translate(226 119) scale(0.12 0.16)"/>
+      <use xlink:href="#fir" transform="translate(231 119) scale(0.34 0.44)"/>
+      <use xlink:href="#fir" transform="translate(242 119) scale(0.25 0.32)"/>
+      <use xlink:href="#fir" transform="translate(251 120) scale(0.29 0.38)"/>
+      <use xlink:href="#fir" transform="translate(262 121) scale(0.34 0.44)"/>
+      <use xlink:href="#fir" transform="translate(278 123) scale(0.24 0.31)"/>
+      <use xlink:href="#fir" transform="translate(287 124) scale(0.30 0.38)"/>
+      <use xlink:href="#fir" transform="translate(302 126) scale(0.16 0.20)"/>
+      <use xlink:href="#fir" transform="translate(309 127) scale(0.24 0.31)"/>
+      <use xlink:href="#fir" transform="translate(318 128) scale(0.27 0.35)"/>
+      <use xlink:href="#fir" transform="translate(332 130) scale(0.26 0.33)"/>
+      <use xlink:href="#fir" transform="translate(343 131) scale(0.34 0.44)"/>
+      <use xlink:href="#fir" transform="translate(354 132) scale(0.20 0.26)"/>
+      <use xlink:href="#fir" transform="translate(361 132) scale(0.15 0.20)"/>
+      <use xlink:href="#fir" transform="translate(369 132) scale(0.24 0.31)"/>
+      <use xlink:href="#fir" transform="translate(381 131) scale(0.23 0.29)"/>
+      <use xlink:href="#fir" transform="translate(392 130) scale(0.13 0.18)"/>
+      <use xlink:href="#fir" transform="translate(396 130) scale(0.25 0.32)"/>
+      <use xlink:href="#fir" transform="translate(407 128) scale(0.37 0.48)"/>
+      <use xlink:href="#fir" transform="translate(422 124) scale(0.16 0.21)"/>
+      <use xlink:href="#fir" transform="translate(427 123) scale(0.17 0.23)"/>
+      <use xlink:href="#fir" transform="translate(434 121) scale(0.20 0.26)"/>
+      <use xlink:href="#fir" transform="translate(444 118) scale(0.26 0.33)"/>
+      <use xlink:href="#fir" transform="translate(453 115) scale(0.34 0.45)"/>
+      <use xlink:href="#fir" transform="translate(464 110) scale(0.46 0.60)"/>
+      <use xlink:href="#fir" transform="translate(482 103) scale(0.50 0.65)"/>
+    </g>
+    <g fill="#103c2c">
+      <path d="M0 117 25 127 49 137 74 146 98 153 123 157 147 158 172 156 196 152 221 147 245 142 270 140 294 139 319 141 343 144 368 148 392 151 417 151 441 148 466 142 490 132V176H0Z"/>
+      <use xlink:href="#fir" transform="translate(0 121) scale(0.44 0.57)"/>
+      <use xlink:href="#fir" transform="translate(13 126) scale(0.75 0.97)"/>
+      <use xlink:href="#fir" transform="translate(36 135) scale(0.43 0.56)"/>
+      <use xlink:href="#fir" transform="translate(52 142) scale(0.49 0.64)"/>
+      <use xlink:href="#fir" transform="translate(65 147) scale(0.20 0.26)"/>
+      <use xlink:href="#fir" transform="translate(71 149) scale(0.19 0.24)"/>
+      <use xlink:href="#fir" transform="translate(78 151) scale(0.34 0.44)"/>
+      <use xlink:href="#fir" transform="translate(93 156) scale(0.34 0.44)"/>
+      <use xlink:href="#fir" transform="translate(110 159) scale(0.38 0.49)"/>
+      <use xlink:href="#fir" transform="translate(128 162) scale(0.38 0.49)"/>
+      <use xlink:href="#fir" transform="translate(147 162) scale(0.24 0.31)"/>
+      <use xlink:href="#fir" transform="translate(156 162) scale(0.27 0.36)"/>
+      <use xlink:href="#fir" transform="translate(164 161) scale(0.21 0.27)"/>
+      <use xlink:href="#fir" transform="translate(170 160) scale(0.17 0.22)"/>
+      <use xlink:href="#fir" transform="translate(177 159) scale(0.31 0.40)"/>
+      <use xlink:href="#fir" transform="translate(191 157) scale(0.27 0.35)"/>
+      <use xlink:href="#fir" transform="translate(202 155) scale(0.21 0.27)"/>
+      <use xlink:href="#fir" transform="translate(214 152) scale(0.20 0.26)"/>
+      <use xlink:href="#fir" transform="translate(220 151) scale(0.40 0.51)"/>
+      <use xlink:href="#fir" transform="translate(238 148) scale(0.37 0.49)"/>
+      <use xlink:href="#fir" transform="translate(249 146) scale(0.35 0.45)"/>
+      <use xlink:href="#fir" transform="translate(263 144) scale(0.23 0.30)"/>
+      <use xlink:href="#fir" transform="translate(274 143) scale(0.32 0.41)"/>
+      <use xlink:href="#fir" transform="translate(290 143) scale(0.42 0.54)"/>
+      <use xlink:href="#fir" transform="translate(302 143) scale(0.18 0.24)"/>
+      <use xlink:href="#fir" transform="translate(309 144) scale(0.25 0.32)"/>
+      <use xlink:href="#fir" transform="translate(318 145) scale(0.31 0.40)"/>
+      <use xlink:href="#fir" transform="translate(328 146) scale(0.32 0.41)"/>
+      <use xlink:href="#fir" transform="translate(341 148) scale(0.32 0.41)"/>
+      <use xlink:href="#fir" transform="translate(353 150) scale(0.33 0.43)"/>
+      <use xlink:href="#fir" transform="translate(362 151) scale(0.16 0.20)"/>
+      <use xlink:href="#fir" transform="translate(370 152) scale(0.24 0.31)"/>
+      <use xlink:href="#fir" transform="translate(379 153) scale(0.20 0.26)"/>
+      <use xlink:href="#fir" transform="translate(388 154) scale(0.26 0.34)"/>
+      <use xlink:href="#fir" transform="translate(398 155) scale(0.45 0.59)"/>
+      <use xlink:href="#fir" transform="translate(421 155) scale(0.28 0.36)"/>
+      <use xlink:href="#fir" transform="translate(429 154) scale(0.51 0.66)"/>
+      <use xlink:href="#fir" transform="translate(452 150) scale(0.36 0.47)"/>
+      <use xlink:href="#fir" transform="translate(471 144) scale(0.80 1.03)"/>
+    </g>
+    <g fill="#09291e">
+      <path d="M0 151 25 156 49 162 74 168 98 175 123 182 147 187 172 189 196 189 221 187 245 184 270 179 294 175 319 172 343 171 368 172 392 173 417 174 441 175 466 172 490 167V176H0Z"/>
+      <use xlink:href="#fir" transform="translate(0 155) scale(0.95 1.23)"/>
+      <use xlink:href="#fir" transform="translate(46 165) scale(0.53 0.70)"/>
+      <use xlink:href="#fir" transform="translate(68 171) scale(0.32 0.42)"/>
+      <use xlink:href="#fir" transform="translate(84 175) scale(0.54 0.70)"/>
+      <use xlink:href="#fir" transform="translate(110 183) scale(0.20 0.26)"/>
+      <use xlink:href="#fir" transform="translate(117 184) scale(0.29 0.37)"/>
+      <use xlink:href="#fir" transform="translate(130 187) scale(0.20 0.26)"/>
+      <use xlink:href="#fir" transform="translate(137 189) scale(0.30 0.39)"/>
+      <use xlink:href="#fir" transform="translate(149 191) scale(0.38 0.50)"/>
+      <use xlink:href="#fir" transform="translate(167 193) scale(0.34 0.45)"/>
+      <use xlink:href="#fir" transform="translate(181 194) scale(0.36 0.47)"/>
+      <use xlink:href="#fir" transform="translate(197 193) scale(0.33 0.43)"/>
+      <use xlink:href="#fir" transform="translate(208 193) scale(0.18 0.23)"/>
+      <use xlink:href="#fir" transform="translate(218 192) scale(0.47 0.60)"/>
+      <use xlink:href="#fir" transform="translate(231 190) scale(0.46 0.60)"/>
+      <use xlink:href="#fir" transform="translate(244 188) scale(0.37 0.48)"/>
+      <use xlink:href="#fir" transform="translate(259 185) scale(0.36 0.47)"/>
+      <use xlink:href="#fir" transform="translate(278 182) scale(0.25 0.33)"/>
+      <use xlink:href="#fir" transform="translate(290 180) scale(0.41 0.53)"/>
+      <use xlink:href="#fir" transform="translate(302 178) scale(0.23 0.29)"/>
+      <use xlink:href="#fir" transform="translate(311 177) scale(0.48 0.63)"/>
+      <use xlink:href="#fir" transform="translate(328 176) scale(0.46 0.60)"/>
+      <use xlink:href="#fir" transform="translate(342 175) scale(0.45 0.58)"/>
+      <use xlink:href="#fir" transform="translate(357 175) scale(0.40 0.52)"/>
+      <use xlink:href="#fir" transform="translate(375 176) scale(0.49 0.64)"/>
+      <use xlink:href="#fir" transform="translate(400 177) scale(0.39 0.50)"/>
+      <use xlink:href="#fir" transform="translate(417 178) scale(0.21 0.28)"/>
+      <use xlink:href="#fir" transform="translate(429 179) scale(0.36 0.46)"/>
+      <use xlink:href="#fir" transform="translate(444 178) scale(0.28 0.36)"/>
+      <use xlink:href="#fir" transform="translate(457 177) scale(0.77 1.00)"/>
+      <use xlink:href="#fir" transform="translate(486 172) scale(0.52 0.67)"/>
+      <use xlink:href="#fir" transform="translate(500 168) scale(1.42 1.85)"/>
+    </g>
+    <g transform="translate(3 181) scale(0.62 0.62)"><g class="branch"><use xlink:href="#sprig"/></g></g><g transform="translate(488 182) scale(-0.72 0.72)"><g class="branch late"><use xlink:href="#sprig"/></g></g>
+    <g class="flies"><use xlink:href="#firefly" x="35" y="66"/><use xlink:href="#firefly" x="57" y="113"/><use xlink:href="#firefly" x="123" y="35"/></g>
+    <g class="flies late"><use xlink:href="#firefly" x="414" y="32"/><use xlink:href="#firefly" x="442" y="129"/><use xlink:href="#firefly" x="394" y="149"/></g>
+    </g>
     <path id="beat" d="M0 93h52l8 -12 11 29 14 -53 13 36h45m243 0h21l8 -15 9 23 11 -37 9 29h46" fill="none" stroke="#56d364" opacity=".52" stroke-width="2.4" stroke-linejoin="round"/>
     <use xlink:href="#beat" class="trace" stroke-dasharray="32 328"/>
     <ellipse cx="239" cy="150" rx="121" ry="13" fill="#060e0a" opacity=".6"/>
@@ -55,9 +205,9 @@
         <use xlink:href="#weight"/><use xlink:href="#weight" transform="scale(-1 1)"/>
       </g>
     </g>
-    <path d="M26 176H464" stroke="#284734"/>
-    <text x="26" y="217" fill="#edfff1" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="-.8">Gym Management System</text>
-    <text x="27" y="251" fill="#7ee787" font-family="monospace" font-size="20">Python / PyQt6</text>
-    <path d="M433 220l23 -23m-21 0h21v21" stroke="#7ee787" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M26 176H464" stroke="#346444"/>
+    <text x="26" y="211" fill="#f0ffe9" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="-.8">Gym Management System</text>
+    <text x="27" y="251" fill="#adf397" font-family="monospace" font-size="20">Python / PyQt6</text>
+    <path d="M433 213l23 -23m-21 0h21v21" stroke="#adf397" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>

@@ -14,8 +14,10 @@ It searches policy documents for claims, checks shipment records for tracking up
 ![My workflow — Intel GPU, local language model, and Markdown notes for review.](./workflow.svg)
 
 <p align="center">
-  <img src="./automation.svg" width="284" alt="Basic automation — trigger, process, and completion">
+  <img src="./automation.svg" width="310" alt="Basic automation — trigger, process, and completion">
 </p>
+
+## Notable projects
 
 <p align="center">
   <a href="https://github.com/francisganapin/Gym-System-7-13-2024"><img src="./gym.svg" width="49%" alt="Open the gym management system built with Python and PyQt6"></a>
