@@ -1,35 +1,41 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="490" height="278" viewBox="0 0 490 278" role="img" aria-labelledby="title desc">
-  <title id="title">Library management</title>
-  <desc id="desc">A magnifying glass searches a stack of books. A Django REST API for cataloging books and authors.</desc>
+  <title id="title">Library Management System</title>
+  <desc id="desc">A magnifying glass scans a stack of books beside a steaming cup of coffee. A Django REST API for cataloging books and authors.</desc>
   <defs>
     <radialGradient id="night" cx=".53" cy=".3" r=".66">
-      <stop stop-color="#403475"/><stop offset="1" stop-color="#0b1127"/>
+      <stop stop-color="#774535"/><stop offset="1" stop-color="#211510"/>
     </radialGradient>
     <linearGradient id="page" x2="0" y2="1">
-      <stop stop-color="#e9e4ff"/><stop offset="1" stop-color="#9a9ad1"/>
+      <stop stop-color="#fff1d2"/><stop offset="1" stop-color="#d6a678"/>
     </linearGradient>
     <linearGradient id="lens" x2=".5" y2="1">
-      <stop stop-color="#9cfff5" stop-opacity=".6"/><stop offset="1" stop-color="#1a6d8d" stop-opacity=".7"/>
+      <stop stop-color="#fff6d8" stop-opacity=".6"/><stop offset="1" stop-color="#c2894b" stop-opacity=".7"/>
     </linearGradient>
     <pattern id="grid" width="64" height="32" patternUnits="userSpaceOnUse">
-      <path d="M0 16 32 0 64 16 32 32Z" fill="none" stroke="#a49afa" opacity=".2"/>
+      <path d="M0 16 32 0 64 16 32 32Z" fill="none" stroke="#ebc295" opacity=".2"/>
     </pattern>
     <clipPath id="panel"><rect width="490" height="278" rx="22"/></clipPath>
     <g id="book" stroke-linejoin="round">
       <path d="M0 0l78 -33 116 25 -77 36Z" stroke="currentColor" fill="currentColor" stroke-width="4"/>
       <path d="M0 0q-13 12 0 24l117 28V28Z" fill="currentColor" stroke="currentColor" stroke-width="4"/>
-      <path d="M0 0q-13 12 0 24l117 28V28Z" fill="#18103d" opacity=".29"/>
+      <path d="M0 0q-13 12 0 24l117 28V28Z" fill="#321408" opacity=".29"/>
       <path d="M117 29l74 -35v19l-74 37q-9 -10 0 -21Z" fill="url(#page)"/>
       <path d="M117 52l77 -38" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
-      <path d="M126 36l54 -26M132 39l44 -21" stroke="#6f69a8" stroke-width="1.4"/>
+      <path d="M126 36l54 -26M132 39l44 -21" stroke="#986138" stroke-width="1.4"/>
       <path d="M14 4q-9 10 -1 22M21 6q-9 10 -1 22M95 24q-9 10 -1 21" fill="none" stroke="#fff0d6" stroke-width="3"/>
       <path d="M35 19l42 10" stroke="#fff8ef" stroke-width="4" stroke-linecap="round"/>
     </g>
     <style>
-      @keyframes search {0%,100% {transform:translate(0,0)} 48%,60% {transform:translate(-28px,12px)}}
+      @keyframes search {0%,100% {transform:translate(0,0)} 48%,53% {transform:translate(-104px,24px)}}
       @keyframes twinkle {0%,100%{opacity:.34} 55%{opacity:1}}
+      @keyframes slideBook {0%,100%{transform:translateX(0)} 48%,58%{transform:translate(-24px,-5px)}}
+      @keyframes steamRise {0%{opacity:0;transform:translateY(5px)} 36%{opacity:.95} 100%{opacity:0;transform:translate(7px,-18px)}}
       @media (prefers-reduced-motion:no-preference) {
-        .glass {animation:search 4.6s ease-in-out infinite}
+        .steam {animation:steamRise 2.1s ease-out -1.4s infinite}
+        .steam.middle {animation-delay:-.7s}
+        .steam.last {animation-delay:-1.8s}
+        .topBook {animation:slideBook 3.5s ease-in-out infinite}
+        .glass {animation:search 3.5s ease-in-out infinite}
         .star {animation:twinkle 2.3s ease-in-out infinite}
       }
     </style>
@@ -37,29 +43,47 @@
   <g clip-path="url(#panel)">
     <rect width="490" height="278" fill="url(#night)"/>
     <path d="M0 0H490V173H0Z" fill="url(#grid)"/>
-    <path d="M0 97h60l38 -19h70m143 31h73l44 -22h62" stroke="#9987ff" stroke-width="2" opacity=".6" fill="none"/>
-    <circle cx="61" cy="97" r="4" fill="#ccbeff"/><circle cx="428" cy="87" r="4" fill="#ccbeff"/>
+    <path d="M0 97h32m385 0h30l18 -10h25" stroke="#bf8553" stroke-width="2" opacity=".6" fill="none"/>
+    <circle cx="32" cy="97" r="4" fill="#f4c798"/><circle cx="447" cy="97" r="4" fill="#f4c798"/>
     <g class="star" fill="#ffe0ac">
-      <path d="M93 28l3 11 10 3 -10 3 -3 11 -3 -11 -11 -3 11 -3ZM396 105l2 8 8 2 -8 2 -2 8 -2 -8 -8 -2 8 -2Z"/>
+      <path d="M45 24l3 11 10 3 -10 3 -3 11 -3 -11 -11 -3 11 -3ZM446 117l2 8 8 2 -8 2 -2 8 -2 -8 -8 -2 8 -2Z"/>
       <circle cx="365" cy="29" r="3"/><circle cx="100" cy="127" r="3"/>
     </g>
-    <ellipse cx="236" cy="151" rx="125" ry="14" fill="#070824" opacity=".6"/>
-    <use xlink:href="#book" x="128" y="103" color="#9076ff"/>
-    <use xlink:href="#book" x="143" y="76" color="#38d3c4"/>
-    <use xlink:href="#book" x="124" y="49" color="#ffa66c"/>
+    <g transform="translate(42 0)">
+    <ellipse cx="236" cy="151" rx="125" ry="14" fill="#140b05" opacity=".6"/>
+    <use xlink:href="#book" x="128" y="103" color="#b86041"/>
+    <use xlink:href="#book" x="143" y="76" color="#e19951"/>
+    <g class="topBook">
+    <use xlink:href="#book" x="124" y="49" color="#8f4930"/>
     <path d="M161 50l44 -19 70 15 -43 21Z" stroke="#ffe3b8" stroke-width="2" fill="none"/>
     <path d="M190 48l41 9m-30 -15 41 9" stroke="#fff1d0" stroke-width="3" stroke-linecap="round"/>
+    </g>
     <g class="glass">
-      <path d="M331 87l32 33" stroke="#9ef2ed" stroke-width="12" stroke-linecap="round"/>
-      <path d="M343 100l27 28" stroke="#ada4ff" stroke-width="20" stroke-linecap="round"/>
-      <path d="M343 95l29 29" stroke="#e5dbff" stroke-width="5" stroke-linecap="round"/>
-      <circle cx="302" cy="59" r="41" fill="url(#lens)" stroke="#438aa4" stroke-width="10"/>
-      <circle cx="300" cy="56" r="41" fill="none" stroke="#a5fff2" stroke-width="6"/>
+      <path d="M331 87l32 33" stroke="#ffd791" stroke-width="12" stroke-linecap="round"/>
+      <path d="M343 100l27 28" stroke="#cf7847" stroke-width="20" stroke-linecap="round"/>
+      <path d="M343 95l29 29" stroke="#ffe1b2" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="302" cy="59" r="41" fill="url(#lens)" stroke="#a56132" stroke-width="10"/>
+      <circle cx="300" cy="56" r="41" fill="none" stroke="#ffe2a9" stroke-width="6"/>
       <path d="M273 52q4 -19 24 -23" stroke="white" stroke-width="5" opacity=".85" stroke-linecap="round" fill="none"/>
     </g>
-    <path d="M26 176H464" stroke="#354161"/>
-    <text x="26" y="217" fill="#f5f6ff" font-family="Arial, sans-serif" font-size="33" font-weight="bold" letter-spacing="-.8">Library management</text>
-    <text x="27" y="251" fill="#beafff" font-family="monospace" font-size="20">Django / REST API</text>
-    <path d="M433 220l23 -23m-21 0h21v21" stroke="#beafff" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(92 115) scale(.96)">
+        <ellipse cx="0" cy="35" rx="51" ry="10" fill="#1b0d08" opacity=".6"/>
+        <ellipse cx="0" cy="31" rx="49" ry="10" fill="#d4935c" stroke="#ffe3af" stroke-width="2"/>
+        <path d="M30 0C61 -10 58 23 29 20" fill="none" stroke="#efbf89" stroke-width="8"/>
+        <path d="M-37 -8Q-37 25 -17 31Q0 36 17 31Q37 25 37 -8Z" fill="#ffe4b7" stroke="#fff2d9" stroke-width="2"/>
+        <path d="M-35 -6Q-32 24 -14 30Q2 34 16 30Q-18 28 -21 -5Z" fill="#d09a69"/>
+        <ellipse cy="-8" rx="37" ry="10" fill="#5e301c" stroke="#fff2d9" stroke-width="4"/>
+        <path d="M-21 -8Q-12 -14 8 -12M10 -5Q16 -5 22 -8" fill="none" stroke="#d4975c" stroke-width="2.6" stroke-linecap="round"/>
+        <g stroke="#fff3d5" stroke-width="4" stroke-linecap="round" fill="none">
+          <path class="steam" d="M-16 -23c9 -12 -13 -15 -3 -29"/>
+          <path class="steam middle" d="M1 -26c11 -12 -12 -19 0 -36"/>
+          <path class="steam last" d="M17 -23c11 -12 -11 -16 0 -27"/>
+        </g>
+    </g>
+    <path d="M26 176H464" stroke="#71462b"/>
+    <text x="26" y="217" fill="#fff4e2" font-family="Arial, sans-serif" font-size="28" font-weight="bold" letter-spacing="-.8">Library Management System</text>
+    <text x="27" y="251" fill="#ffc481" font-family="monospace" font-size="20">Django / REST API</text>
+    <path d="M433 220l23 -23m-21 0h21v21" stroke="#ffc481" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
 </svg>
