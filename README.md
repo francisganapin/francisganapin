@@ -11,6 +11,8 @@ It searches policy documents for claims, checks shipment records for tracking up
 
 </details>
 
+![My workflow — Intel GPU, local language model, and Markdown notes for review.](./workflow.svg)
+
 <p align="center">
   <a href="https://github.com/francisganapin/Gym-System-7-13-2024"><img src="./gym.svg" width="49%" alt="Open the gym management system built with Python and PyQt6"></a>
   <a href="https://github.com/francisganapin/libraryDjango"><img src="./library.svg" width="49%" alt="Open the library management API built with Django REST Framework"></a>
