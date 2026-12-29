@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="title desc">
+  <title id="title">Francis Ganapin · Building a RAG assistant for logistics</title>
+  <desc id="desc">A parcel floats above a stack of illuminated layers. A policy document feeds into the stack and a chat reply emerges. Python, Django, SQL and Power BI.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".5">
+      <stop stop-color="#080f21"/><stop offset="1" stop-color="#10152f"/>
+    </linearGradient>
+    <radialGradient id="sky">
+      <stop stop-color="#4d45b0" stop-opacity=".58"/><stop offset="1" stop-color="#42348b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#53ffe7" stop-opacity=".68"/><stop offset="1" stop-color="#31dcff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#296684"/><stop offset=".68" stop-color="#184363"/><stop offset="1" stop-color="#126e80"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#2e2768"/><stop offset=".5" stop-color="#7663eb"/><stop offset=".51" stop-color="#48399c"/><stop offset="1" stop-color="#242453"/>
+    </linearGradient>
+    <linearGradient id="box" x2=".2" y2="1">
+      <stop stop-color="#ffc685"/><stop offset="1" stop-color="#fa8858"/>
+    </linearGradient>
+    <pattern id="grid" width="72" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 18 36 0 72 18 36 36Z" fill="none" stroke="#968cfa" stroke-opacity=".17"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".28" stop-color="white"/>
+    </linearGradient>
+    <mask id="gridFade"><rect x="475" y="0" width="525" height="340" fill="url(#fade)"/></mask>
+    <clipPath id="corners"><rect width="1000" height="340" rx="22"/></clipPath>
+    <path id="plate" d="M-104 0Q-110 -3 -103 -7L-7 -55Q0 -58 7 -55L103 -7Q110 -3 104 0L7 49Q0 52 -7 49Z"/>
+    <g id="layer" stroke="#a393ff" stroke-linejoin="round">
+      <path d="M-107 -4V7Q-107 10 -102 12L-7 60Q0 64 7 60L102 12Q107 10 107 7V-4" fill="url(#edge)"/>
+      <use xlink:href="#plate" fill="#272457" stroke-width="1.6"/>
+      <path d="M-89 15 -70 24M-64 27 -61 28.5" stroke="#c6c1ff" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <path id="incoming" d="M574 168v37l54 27 75-38"/>
+    <path id="outgoing" d="M815 189l47 24 62-31v-64"/>
+    <path id="star" d="M0 -7 1.7 -1.7 7 0 1.7 1.7 0 7 -1.7 1.7 -7 0 -1.7 -1.7Z"/>
+    <style>
+      @keyframes hoverBox {0%,100% {transform:translateY(0)} 50% {transform:translateY(-8px)}}
+      @keyframes travel {to {stroke-dashoffset:-240}}
+      @keyframes pulse {0%,100% {opacity:1} 50% {opacity:.35}}
+      @media (prefers-reduced-motion:no-preference) {
+        .parcel {animation:hoverBox 4s ease-in-out infinite}
+        .packet {animation:travel 3.4s linear infinite}
+        .reply {animation:pulse 1.8s ease-in-out infinite}
+        .second {animation-delay:.2s}
+        .third {animation-delay:.4s}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#corners)">
+    <rect width="1000" height="340" fill="url(#night)"/>
+    <ellipse cx="753" cy="182" rx="307" ry="271" fill="url(#sky)"/>
+    <rect x="475" width="525" height="340" fill="url(#grid)" mask="url(#gridFade)"/>
+    <g fill="#c7bdff">
+      <use xlink:href="#star" x="635" y="76"/><use xlink:href="#star" x="897" y="261"/>
+      <circle cx="837" cy="40" r="2"/><circle cx="609" cy="286" r="2"/><circle cx="549" cy="73" r="2"/>
+    </g>
+    <g fill="#7df2da">
+      <use xlink:href="#star" x="856" y="133"/><use xlink:href="#star" x="587" y="261"/>
+      <circle cx="967" cy="212" r="2"/><circle cx="666" cy="140" r="2"/>
+    </g>
+    <!-- A policy in, a reply out -->
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <g stroke="#6780c7" stroke-width="2"><use xlink:href="#incoming"/><use xlink:href="#outgoing"/></g>
+      <g stroke="#85ffec" stroke-width="4" stroke-dasharray="11 109">
+        <use xlink:href="#incoming" class="packet"/><use xlink:href="#outgoing" class="packet"/>
+      </g>
+      <path d="M620 237l-58 -29v-19M883 217l53 -27v-37" stroke="#6663bd"/>
+    </g>
+    <g transform="translate(574 138)" stroke-linejoin="round">
+      <rect x="-25" y="-23" width="41" height="57" rx="5" fill="#2d3765" stroke="#9086fc" stroke-width="2"/>
+      <path d="M-12 -30H9L24 -15V22Q24 27 19 27H-12Q-17 27 -17 22V-25Q-17 -30 -12 -30Z" fill="#202c54" stroke="#a3fcf1" stroke-width="2.5"/>
+      <path d="M9 -29V-15H23" fill="#387988" stroke="#a3fcf1" stroke-width="2"/>
+      <path d="M-7 -4H13M-7 5H13M-7 14H5" stroke="#90f7e9" stroke-linecap="round" stroke-width="3"/>
+    </g>
+    <g transform="translate(924 93)">
+      <path d="M-20 -24H20Q32 -24 32 -12V8Q32 20 20 20H-3L-17 31V20H-20Q-32 20 -32 8V-12Q-32 -24 -20 -24Z" fill="#254559" stroke="#91fbee" stroke-linejoin="round" stroke-width="2.5"/>
+      <g fill="#a1fff2"><circle class="reply" cx="-14" cy="-2" r="4"/><circle class="reply second" cy="-2" r="4"/><circle class="reply third" cx="14" cy="-2" r="4"/></g>
+    </g>
+    <!-- Isometric document stack and shipping parcel -->
+    <g transform="translate(752 190)">
+      <ellipse cy="68" rx="113" ry="54" fill="#070921" opacity=".64"/>
+      <use xlink:href="#layer" y="42"/><use xlink:href="#layer" y="21"/>
+      <use xlink:href="#layer"/>
+      <use xlink:href="#plate" fill="url(#glass)" stroke="#90fff1" stroke-width="2"/>
+      <path d="M-84 -3 0 -45 84 -3 0 39Z" fill="none" stroke="#6df5ed" stroke-dasharray="4 4"/>
+      <ellipse cy="-9" rx="102" ry="52" fill="url(#aura)"/>
+      <g class="parcel" stroke-linejoin="round">
+        <path d="M-64 -111 0 -143 64 -111 0 -79Z" fill="#ffdda6" stroke="#fff1ca" stroke-width="2"/>
+        <path d="M-64 -111 0 -79V-9L-64 -41Z" fill="url(#box)" stroke="#ffc898" stroke-width="2"/>
+        <path d="M64 -111 0 -79V-9L64 -41Z" fill="#cf5b45" stroke="#ff9869" stroke-width="2"/>
+        <path d="M-40 -123 -23 -131.5 41 -99.5 24 -91Z" fill="#fff7d8"/>
+        <path d="M24 -91 41 -99.5V-75L37 -76 33 -71 29 -72 24 -66Z" fill="#ffcc9c"/>
+        <g transform="matrix(1 .5 0 1 -54 -93)">
+          <rect width="43" height="24" rx="3" fill="#fff7dc"/>
+          <text x="21.5" y="17" text-anchor="middle" fill="#592938" font-family="Arial, sans-serif" font-weight="bold" font-size="15">RAG</text>
+          <path d="M2 37v10m4 -10v10m3 -10v10m6 -10v10m4 -10v10m4 -10v10m7 -10v10" stroke="#783934" stroke-width="2"/>
+        </g>
+        <path d="M34 -37v-15l-5 8m5 -8 5 3m9 5v-15l-5 8m5 -8 5 3M28 -30l27 -13" stroke="#ffce9f" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+      </g>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#f5f6ff">
+      <path d="M51 69l9 8 -9 8m16 0h12" fill="none" stroke="#80f6de" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="93" y="84" fill="#80f6de" font-family="monospace" font-size="20">@francisganapin</text>
+      <text x="47" y="159" font-size="54" font-weight="bold" letter-spacing="-2">Francis Ganapin</text>
+      <text x="50" y="206" font-size="25" fill="#d2d9f1">Building a RAG assistant for logistics.</text>
+      <g font-family="monospace" font-size="19" fill="#ada9fb">
+        <text x="50" y="271">Python</text><text x="159" y="271">Django</text><text x="268" y="271">SQL</text><text x="373" y="271" fill="#ffda80">Power BI</text>
+      </g>
+      <g fill="#ffda80">
+        <rect x="342" y="263" width="6" height="9" rx="1.5"/>
+        <rect x="350" y="258" width="6" height="14" rx="1.5"/>
+        <rect x="358" y="252" width="6" height="20" rx="1.5"/>
+      </g>
+      <path d="M139 254l-6 20m115 -20 -6 20m82 -20 -6 20" stroke="#64618c" stroke-width="2"/>
+    </g>
+  </g>
+</svg>
