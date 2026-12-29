@@ -4,19 +4,19 @@
   <defs>
     <clipPath id="frame"><rect width="1000" height="234" rx="22"/></clipPath>
     <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r="1" fill="#d4a174" opacity=".24"/>
+      <circle cx="10" cy="10" r="1" fill="#6fc18a" opacity=".24"/>
     </pattern>
     <radialGradient id="glow">
       <stop stop-color="currentColor" stop-opacity=".35"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="chip" x2=".3" y2="1">
-      <stop stop-color="#ffe5a8"/><stop offset=".36" stop-color="#cc8044"/><stop offset="1" stop-color="#793e27"/>
+      <stop stop-color="#c9ffd1"/><stop offset=".36" stop-color="#3db45d"/><stop offset="1" stop-color="#116329"/>
     </linearGradient>
     <linearGradient id="screen" x2=".4" y2="1">
-      <stop stop-color="#603b2a"/><stop offset="1" stop-color="#251711"/>
+      <stop stop-color="#1b4f32"/><stop offset="1" stop-color="#0d1d16"/>
     </linearGradient>
     <linearGradient id="paper" x2=".25" y2="1">
-      <stop stop-color="#fff2d2"/><stop offset="1" stop-color="#ffce8b"/>
+      <stop stop-color="#f0fff3"/><stop offset="1" stop-color="#b7e3bf"/>
     </linearGradient>
     <path id="pins" d="M-35 -52v-10m14 10v-10m14 10v-10m14 10v-10m14 10v-10m14 10v-10"/>
     <path id="traces" d="M0 0h142m-137 -19h30l16 10h40l16 -10h30M5 19h30l16 -10h40l16 10h30"/>
@@ -48,60 +48,60 @@
     </style>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1000" height="234" fill="#211510"/>
+    <rect width="1000" height="234" fill="#0d1117"/>
     <rect width="1000" height="170" fill="url(#dots)"/>
     <g opacity=".85">
-      <ellipse cx="166" cy="91" rx="190" ry="120" fill="url(#glow)" color="#d8893e"/>
-      <ellipse cx="500" cy="91" rx="201" ry="130" fill="url(#glow)" color="#da9161"/>
-      <ellipse cx="834" cy="91" rx="185" ry="120" fill="url(#glow)" color="#fc9560"/>
+      <ellipse cx="166" cy="91" rx="190" ry="120" fill="url(#glow)" color="#238636"/>
+      <ellipse cx="500" cy="91" rx="201" ry="130" fill="url(#glow)" color="#2ea043"/>
+      <ellipse cx="834" cy="91" rx="185" ry="120" fill="url(#glow)" color="#238636"/>
     </g>
-    <use xlink:href="#bridge" x="251" y="91" color="#ffd89a"/>
-    <use xlink:href="#bridge" x="607" y="91" color="#ffbc82"/>
+    <use xlink:href="#bridge" x="251" y="91" color="#7ee787"/>
+    <use xlink:href="#bridge" x="607" y="91" color="#7ee787"/>
     <!-- GPU package -->
     <g transform="translate(166 90)">
-      <g stroke="#e5b988" stroke-width="6" stroke-linecap="round">
+      <g stroke="#8ad995" stroke-width="6" stroke-linecap="round">
         <use xlink:href="#pins"/><use xlink:href="#pins" transform="rotate(90)"/>
         <use xlink:href="#pins" transform="rotate(180)"/><use xlink:href="#pins" transform="rotate(270)"/>
       </g>
-      <rect x="-53" y="-53" width="106" height="106" rx="12" fill="url(#chip)" stroke="#ffe2ad" stroke-width="2.5"/>
-      <rect x="-44" y="-44" width="88" height="88" rx="8" fill="#3c2117" stroke="#894b31" stroke-width="3"/>
-      <g class="core" fill="#ffd78a">
+      <rect x="-53" y="-53" width="106" height="106" rx="12" fill="url(#chip)" stroke="#b9ffba" stroke-width="2.5"/>
+      <rect x="-44" y="-44" width="88" height="88" rx="8" fill="#10271b" stroke="#217a3f" stroke-width="3"/>
+      <g class="core" fill="#7ee787">
         <path d="M-33 -33h30v30h-30zm36 0h30v30H3zm-36 36h30v30h-30z"/>
-        <path d="M3 3h30v30H3Z" fill="#e68c58"/>
-        <path d="M-28 -25h19m-19 7h19m-19 7h19M9 -25h18M9 -18h18M9 -11h18M-28 11h19m-19 7h19m-19 7h19M9 11h18M9 18h18M9 25h18" stroke="#6b3a22" stroke-width="3"/>
+        <path d="M3 3h30v30H3Z" fill="#39d353"/>
+        <path d="M-28 -25h19m-19 7h19m-19 7h19M9 -25h18M9 -18h18M9 -11h18M-28 11h19m-19 7h19m-19 7h19M9 11h18M9 18h18M9 25h18" stroke="#15592d" stroke-width="3"/>
       </g>
     </g>
     <!-- Local model running in a terminal -->
     <g transform="translate(500 90)">
-      <rect x="-82" y="-54" width="164" height="116" rx="13" fill="#9f5631"/>
-      <rect x="-82" y="-58" width="164" height="115" rx="13" fill="url(#screen)" stroke="#ffd1a4" stroke-width="3"/>
-      <path d="M-80 -33H80" stroke="#cf8656" stroke-width="2"/>
-      <circle cx="-66" cy="-45" r="4" fill="#ff9460"/><circle cx="-53" cy="-45" r="4" fill="#ffda88"/><circle cx="-40" cy="-45" r="4" fill="#e8a969"/>
-      <path d="M-48 -9 0 -16 48 11 0 38 -48 31 0 11 -48 -9 0 38M-48 31 0 -16M0 11H48" fill="none" stroke="#e9b67f" stroke-width="2" opacity=".82"/>
-      <g fill="#ffd99a"><circle cx="-48" cy="-9" r="7"/><circle cx="-48" cy="31" r="7"/></g>
-      <g class="neuron" fill="#ffaf78"><circle cy="-16" r="7"/><circle cy="11" r="7"/><circle cy="38" r="7"/></g>
-      <circle class="output" cx="48" cy="11" r="10" fill="#ffe3ac"/>
+      <rect x="-82" y="-54" width="164" height="116" rx="13" fill="#166435"/>
+      <rect x="-82" y="-58" width="164" height="115" rx="13" fill="url(#screen)" stroke="#9be9a8" stroke-width="3"/>
+      <path d="M-80 -33H80" stroke="#419053" stroke-width="2"/>
+      <circle cx="-66" cy="-45" r="4" fill="#ff7b72"/><circle cx="-53" cy="-45" r="4" fill="#e3b341"/><circle cx="-40" cy="-45" r="4" fill="#56d364"/>
+      <path d="M-48 -9 0 -16 48 11 0 38 -48 31 0 11 -48 -9 0 38M-48 31 0 -16M0 11H48" fill="none" stroke="#8fde9a" stroke-width="2" opacity=".82"/>
+      <g fill="#bcffcf"><circle cx="-48" cy="-9" r="7"/><circle cx="-48" cy="31" r="7"/></g>
+      <g class="neuron" fill="#56d364"><circle cy="-16" r="7"/><circle cy="11" r="7"/><circle cy="38" r="7"/></g>
+      <circle class="output" cx="48" cy="11" r="10" fill="#b5ffc2"/>
     </g>
     <!-- Markdown notebook -->
     <g transform="translate(834 91)">
-      <rect x="-50" y="-54" width="98" height="122" rx="9" fill="#97523e" stroke="#ffae7e" stroke-width="2" transform="rotate(-9)"/>
-      <path d="M-36 -63H19L48 -34V51Q48 58 41 58H-36Q-44 58 -44 50V-55Q-44 -63 -36 -63Z" fill="url(#paper)" stroke="#fff0c6" stroke-width="2.5"/>
-      <path d="M19 -62V-41Q19 -34 26 -34H47" fill="#ff9862" stroke="#d47956" stroke-width="2"/>
-      <text x="-32" y="-11" font-family="monospace" font-size="29" font-weight="bold" fill="#602f19">.md</text>
-      <path class="highlight" d="M-28 20H25" stroke="#ff9453" stroke-width="11" stroke-linecap="round" stroke-dasharray="57"/>
-      <path d="M-28 5H30M-28 20H21M-28 35H6" stroke="#864635" stroke-width="4" stroke-linecap="round"/>
+      <rect x="-50" y="-54" width="98" height="122" rx="9" fill="#166337" stroke="#71d481" stroke-width="2" transform="rotate(-9)"/>
+      <path d="M-36 -63H19L48 -34V51Q48 58 41 58H-36Q-44 58 -44 50V-55Q-44 -63 -36 -63Z" fill="url(#paper)" stroke="#f0fff0" stroke-width="2.5"/>
+      <path d="M19 -62V-41Q19 -34 26 -34H47" fill="#75c487" stroke="#388755" stroke-width="2"/>
+      <text x="-32" y="-11" font-family="monospace" font-size="29" font-weight="bold" fill="#143c23">.md</text>
+      <path class="highlight" d="M-28 20H25" stroke="#83e993" stroke-width="11" stroke-linecap="round" stroke-dasharray="57"/>
+      <path d="M-28 5H30M-28 20H21M-28 35H6" stroke="#254931" stroke-width="4" stroke-linecap="round"/>
       <g class="pencil"><g transform="translate(50 16) rotate(35)">
-        <rect x="-9" y="-42" width="18" height="71" rx="4" fill="#bc5d36" stroke="#502515" stroke-width="2"/>
-        <path d="M-7 -30H7M-7 26H7" stroke="#ffdfaf" stroke-width="5"/>
-        <path d="M-4 -25V22" stroke="#ffb372" stroke-width="4"/>
-        <path d="M-9 29H9L0 48Z" fill="#fff0cf" stroke="#502515" stroke-width="2" stroke-linejoin="round"/>
-        <path d="M-4 40H4L0 48Z" fill="#391905"/>
+        <rect x="-9" y="-42" width="18" height="71" rx="4" fill="#2da44e" stroke="#123a24" stroke-width="2"/>
+        <path d="M-7 -30H7M-7 26H7" stroke="#c3ffd3" stroke-width="5"/>
+        <path d="M-4 -25V22" stroke="#9be9a8" stroke-width="4"/>
+        <path d="M-9 29H9L0 48Z" fill="#e7ffe5" stroke="#123a24" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M-4 40H4L0 48Z" fill="#0b2e17"/>
       </g></g>
     </g>
     <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="29" text-anchor="middle">
-      <text x="166" y="205" fill="#ffd79b">Intel GPU</text>
-      <text x="500" y="205" fill="#ffd79b">Local LLM</text>
-      <text x="834" y="205" fill="#ffd79b">Markdown notes</text>
+      <text x="166" y="205" fill="#7ee787">Intel GPU</text>
+      <text x="500" y="205" fill="#7ee787">Local LLM</text>
+      <text x="834" y="205" fill="#7ee787">Markdown notes</text>
     </g>
   </g>
 </svg>

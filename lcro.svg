@@ -2,14 +2,14 @@
   <title id="title">LCRO Government System</title>
   <desc id="desc">A government building and a closed padlock indicate a private project.</desc>
   <defs>
-    <radialGradient id="coffee" cx=".14" cy=".48" r=".56">
-      <stop stop-color="#694027"/><stop offset=".52" stop-color="#352017"/><stop offset="1" stop-color="#211510"/>
+    <radialGradient id="forest" cx=".14" cy=".48" r=".56">
+      <stop stop-color="#185431"/><stop offset=".52" stop-color="#10291f"/><stop offset="1" stop-color="#0d1117"/>
     </radialGradient>
-    <linearGradient id="brass" x2=".35" y2="1">
-      <stop stop-color="#fff1c9"/><stop offset=".45" stop-color="#efb46c"/><stop offset="1" stop-color="#c6783d"/>
+    <linearGradient id="jade" x2=".35" y2="1">
+      <stop stop-color="#d3ffd9"/><stop offset=".45" stop-color="#7ee787"/><stop offset="1" stop-color="#2ea043"/>
     </linearGradient>
     <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r="1" fill="#d4a174" opacity=".22"/>
+      <circle cx="10" cy="10" r="1" fill="#6fc18a" opacity=".22"/>
     </pattern>
     <clipPath id="facade"><path d="M38 61 120 20 202 61ZM45 67h150v9H45ZM57 77h15v38H57ZM94 77h15v38H94ZM131 77h15v38h-15ZM168 77h15v38h-15ZM48 117h144v8H48ZM39 129h162v7H39Z"/></clipPath>
     <style>
@@ -21,22 +21,22 @@
       }
     </style>
   </defs>
-  <rect width="1000" height="156" rx="22" fill="url(#coffee)"/>
+  <rect width="1000" height="156" rx="22" fill="url(#forest)"/>
   <rect width="226" height="156" rx="22" fill="url(#dots)"/>
   <g clip-path="url(#facade)">
-    <rect width="210" height="150" fill="url(#brass)"/>
-    <path class="sweep" d="M-40 159 13 12h24l-53 147Z" fill="#fff4d0" opacity=".78"/>
+    <rect width="210" height="150" fill="url(#jade)"/>
+    <path class="sweep" d="M-40 159 13 12h24l-53 147Z" fill="#f4fff7" opacity=".78"/>
   </g>
-  <path d="M67 54 120 28 173 54Z" fill="#653620"/>
-  <circle cx="120" cy="45" r="7" fill="#ffe6b5"/>
-  <path class="spark" d="M45 21l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3ZM199 80l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2Z" fill="#ffe2b4"/>
-  <text x="242" y="91" fill="#fff4e2" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="bold" letter-spacing="-1">LCRO Government System</text>
-  <path d="M743 43v70" stroke="#71462b" stroke-width="2"/>
+  <path d="M67 54 120 28 173 54Z" fill="#10502a"/>
+  <circle cx="120" cy="45" r="7" fill="#b5ffd2"/>
+  <path class="spark" d="M45 21l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3ZM199 80l2 7 7 2 -7 2 -2 7 -2 -7 -7 -2 7 -2Z" fill="#abfabc"/>
+  <text x="242" y="91" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="37" font-weight="bold" letter-spacing="-1">LCRO Government System</text>
+  <path d="M743 43v70" stroke="#284734" stroke-width="2"/>
   <g transform="translate(800 78)">
-    <path d="M-13 -4v-9a13 13 0 0 1 26 0v9" fill="none" stroke="#ffdc9c" stroke-width="6"/>
-    <rect x="-21" y="-6" width="42" height="33" rx="6" fill="url(#brass)"/>
-    <circle cy="7" r="5" fill="#492614"/>
-    <path d="M0 8v10" stroke="#492614" stroke-linecap="round" stroke-width="5"/>
+    <path d="M-13 -4v-9a13 13 0 0 1 26 0v9" fill="none" stroke="#99f9ad" stroke-width="6"/>
+    <rect x="-21" y="-6" width="42" height="33" rx="6" fill="url(#jade)"/>
+    <circle cy="7" r="5" fill="#0f351e"/>
+    <path d="M0 8v10" stroke="#0f351e" stroke-linecap="round" stroke-width="5"/>
   </g>
-  <text x="844" y="88" fill="#ffcb8b" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="30">Private</text>
+  <text x="844" y="88" fill="#7ee787" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="30">Private</text>
 </svg>
