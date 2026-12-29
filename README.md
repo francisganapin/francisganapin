@@ -1,6 +1,6 @@
 ![Francis Ganapin — Building a RAG assistant for logistics. Python, Django, SQL and Power BI.](./ganapin.svg)
 
-Hi, I’m Francis. I build **Django** apps and **Power BI** dashboards for freelance clients. I also use **basic automation** for repetitive tasks.
+Hi, I’m Francis. I build **Django** apps and **Power BI** dashboards. I also use **basic automation** for repetitive tasks.
 
 I’m learning **RAG** by building a logistics assistant. I use my **Intel GPU** to run AI models locally. I read through most of my **Markdown** (`.md`) files to review what I’ve learned.
 
